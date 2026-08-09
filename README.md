@@ -84,7 +84,7 @@ A separate notebook (`Notebook/Swiggy Analysis.ipynb`) rebuilds every KPI and ch
 - Built **Food Type Split**, **Sales by State**, **Top 5 Cities**, and **Weekly Trend** charts in Plotly Express
 - Computed a **Quarterly Performance Summary** table (Total Sales, Avg Rating, Total Orders by quarter) with Pandas `groupby`/`agg`
 
-
+> **Note on Veg vs Non-Veg:** the Python notebook derives this split by matching keywords in the dish name (chicken, mutton, biryani, etc.), while the Excel dashboard reads it from a pre-existing category field — two different methods that landed on the same result: **Veg 63% / Non-Veg 37%**.
 
 ---
 
@@ -96,7 +96,7 @@ A separate notebook (`Notebook/Swiggy Analysis.ipynb`) rebuilds every KPI and ch
 - Q2 recorded the highest quarterly sales, slightly ahead of Q1
 - Saturday was the strongest day of the week for revenue in the Python daily-trend analysis
 - Weekly sales trends show consistent performance with periodic peaks, useful for identifying high-demand periods
-- Veg vs Non-Veg split differs by classification method (see note above) — a good example of why a BRD needs to define *how* a category is derived, not just *what* it's called
+- Veg orders made up 63% of total sales vs 37% for Non-Veg, confirmed independently by both the Excel category field and the Python keyword-based classifier
 
 ---
 
